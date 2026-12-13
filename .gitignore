@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Training outputs (checkpoints, logs, fine-tuned models)
+results/
+
+# macOS
+.DS_Store
